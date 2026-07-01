@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0293/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道略等造神碑像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0092.xml
+    old_id: I01n0092
+hash: sha256:7029381cd0e4e9865494de986cae86b7aaccfc770a4fd4e1bd4b2404c983dca7
