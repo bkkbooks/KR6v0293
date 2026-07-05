@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0293_000.yaml, hash: 'sha256:7029381cd0e4e9865494de986cae86b7aaccfc770a4fd4e1bd4b2404c983dca7'}
-  - {seq: 1, filename: KR6v0293_001.yaml, hash: 'sha256:4fa7104f5c668a667d54c4ee38f8f28a153d34fc3d651c780617c769c361a651'}
+  - {seq: 1, filename: KR6v0293_001.yaml, hash: 'sha256:d0a9f6cb5ed6e46f9fb30ec7003bb469d9a5d8ec16f840bbad4d42baf997ab86'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0293_001.markers.yaml, hash: 'sha256:e31c61d509ea0bae3f2b03a33c705b16316d65787ff7ecdf148c15ef09639ef4'}
+  - {seq: 0, role: markers, filename: assets/KR6v0293_000.markers.yaml, hash: 'sha256:99c2be5296bc261041e0e3416dc6370dc1236cdedc6192ec6c9b52301471a501'}
+  - {seq: 1, role: markers, filename: assets/KR6v0293_001.markers.yaml, hash: 'sha256:48450d62532cb4b1c5b57ec768d9cc2f527115a5b537bc908f1869e00ba9cd8e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 道略等造神碑像記
   type: juan
   level: 1
-hash: sha256:e531cae6cbd7a955a4f73047624b50409cf52dd2fbd39e64217cef4c47ce1470
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:01c69f5b6d9b3df73354adfec1fbc0df21ce05431dd4aa9c13727aeb2843e855
