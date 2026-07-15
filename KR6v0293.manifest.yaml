@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0293/v1
 canonical_location: https://kanripo.org/bkk/KR6v0293/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 道略等造神碑像記
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0293_000.yaml, hash: 'sha256:7029381cd0e4e9865494de986cae86b7aaccfc770a4fd4e1bd4b2404c983dca7'}
-  - {seq: 1, filename: KR6v0293_001.yaml, hash: 'sha256:d0a9f6cb5ed6e46f9fb30ec7003bb469d9a5d8ec16f840bbad4d42baf997ab86'}
+  - {seq: 1, filename: KR6v0293_001.yaml, hash: 'sha256:8d3d93a9c41f3120bbf9423c3ba0cac4139d1731c68b7b081a41a050590d1c52'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0293_000.markers.yaml, hash: 'sha256:99c2be5296bc261041e0e3416dc6370dc1236cdedc6192ec6c9b52301471a501'}
-  - {seq: 1, role: markers, filename: assets/KR6v0293_001.markers.yaml, hash: 'sha256:48450d62532cb4b1c5b57ec768d9cc2f527115a5b537bc908f1869e00ba9cd8e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0293_001.markers.yaml, hash: 'sha256:fda857545a6597b9a429505f6d11f5d227ab6d3fcd3e0701c21ca451f5f2c0cb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 道略等造神碑像記
   type: juan
   level: 1
-hash: sha256:01c69f5b6d9b3df73354adfec1fbc0df21ce05431dd4aa9c13727aeb2843e855
+hash: sha256:191126d4f10d954266b2f1f7a488404b2bfa0fef0c290c90725a579b5fd6ddc7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
